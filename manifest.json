@@ -1,0 +1,19 @@
+{
+  "name": "Vyjmenovaná slova",
+  "short_name": "Vyjmenovaná slova",
+  "description": "Procvičování vyjmenovaných slov pro základní školu",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#1565C0",
+  "theme_color": "#1565C0",
+  "orientation": "portrait-primary",
+  "lang": "cs",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
