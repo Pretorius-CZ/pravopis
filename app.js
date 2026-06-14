@@ -7,12 +7,10 @@
 const DICTIONARY = {
   b: [
     { text: "Petrova rodina b{y}dlí v rodinném domě u lesa." },
-    { text: "Nová rodina se přistěhovala a b{y}dlí v přízemí." },
     { text: "Kde b{y}dlíš? Hledám tě celé odpoledne." },
     { text: "Stará paní b{y}dlela sama v malém domečku." },
     { text: "B{y}dlení ve městě je dražší než na vesnici." },
     { text: "Táta koupil nový b{y}t ve třetím patře." },
-    { text: "B{y}t byl právě vymalován nažluto." },
     { text: "B{y}tový dům postavili na konci ulice." },
     { text: "Starý náb{y}tek jsme odvezli do sběrného dvora." },
     { text: "Selka každé ráno dojila dob{y}tek na statku." },
@@ -26,7 +24,6 @@ const DICTIONARY = {
     { text: "Jezdec opatrně osedlal svou kob{y}lu a vyrazil." },
     { text: "Babička sbírala léčivé b{y}liny na mýtině." },
     { text: "B{y}linný čaj z heřmánku pomáhá při bolesti břicha." },
-    { text: "Na zahrádce pěstujeme různé b{y}liny." },
     { text: "B{y}linář připravil čaj z heřmánku a mátě." },
     { text: "Tomáš je b{y}strý žák a rychle se učí." },
     { text: "B{y}strý chlapec vyřešil hádanku jako první." },
@@ -38,15 +35,12 @@ const DICTIONARY = {
     { text: "Dívky b{y}ly unavené po dlouhém sportovním dni." },
     { text: "Chlapci b{y}li přátelé od první třídy." },
     { text: "B{y}s mi mohl pomoci s domácím úkolem?" },
-    { text: "Ob{y}vatelé panelového domu se sešli na schůzi." },
-    { text: "Selka krmila dob{y}tek na statku každé ráno." },
     { text: "B{y}t s výhledem na řeku stál tři miliony korun." },
     { text: "Pan Novák b{y}val ve svém mládí výborný sportovec." },
     { text: "Ob{y}vatel vesnice viděl v noci záři na obloze." },
     { text: "Na kob{y}le jezdil každý večer na projížďku." },
     { text: "B{y}linka z babiččiny zahrady léčí lépe než pilulka." },
     { text: "B{y}liny se suší a skladují na tmavém a suchém místě." },
-    { text: "Kovář b{y}dlí v malém domku na okraji vsi." },
     { text: "Jak b{y}lo možné, že nikdo nic neviděl?" },
     { text: "Chlapec b{i}l soupeře pěstí do ramene." },
     { text: "Pes b{i}l ocasem o podlahu z radosti." },
@@ -69,9 +63,13 @@ const DICTIONARY = {
     { text: "B{í}lý sníh pokryl celou zahradu přes noc." },
     { text: "Dívka b{í}lila stěny pokoje celý den." },
     { text: "Dívky b{y}ly nadšené z výletu do ZOO." },
-    { text: "Ob{y}vatelé b{y}dlí v bytových domech u řeky." },
     { text: "Kuchař udělal dort jen z b{í}lků, bez žloutků." },
     { text: "B{i}cykl jsme opravili za hodinu v dílně." },
+    { text: "Na večeři nám táta ugriloval šťavnatý b{i}ftek se salátem." },
+    { text: "Po skvělém výkonu diváci volali b{i}s a herci se vrátili na pódium." },
+    { text: "Ve starém b{i}ografu na náměstí promítali filmy za pár korun." },
+    { text: "Na hřišti vznikla b{i}tka a přiběhl dozorující učitel." },
+    { text: "Jezdec švihal koně b{i}čem přes záda, aby přidal do kroku." },
   ],
 
   f: [
@@ -179,6 +177,9 @@ const DICTIONARY = {
     { text: "Červená l{i}ška běhala po lese a hledala potravu." },
     { text: "Závodní l{y}žař dokončil slalom s novým rekordním časem." },
     { text: "L{y}žování v horách je skvělý zimní sport pro celou rodinu." },
+    { text: "V hodinách l{i}teratury čteme básně, pohádky i příběhy." },
+    { text: "L{i}ft v obchodním domě jezdil pomalu a nepříjemně skřípal." },
+    { text: "Maminka koupila nový l{i}kér z borůvek jako dárek pro hosty." },
   ],
 
   m: [
@@ -341,6 +342,8 @@ const DICTIONARY = {
     { text: "S{y}novec přivezl s{ý}r ze Slovenska jako dárek." },
     { text: "S{i}rotek ze školy byl velmi s{i}lný a nebál se ničeho." },
     { text: "S{y}čení hada nás varovalo, abychom se nepřibližovali." },
+    { text: "S{i}réna záchranné služby zavyla a celá ulice se rozestoupila." },
+    { text: "Na s{i}lvestrovský večírek jsme si oblékli masky a kostýmy." },
   ],
 
   v: [
@@ -394,6 +397,9 @@ const DICTIONARY = {
     { text: "V{í}kend trávíme u prarodičů na vesnici." },
     { text: "V{y}právění pohádky bylo tak poutavé, že nikdo nespal." },
     { text: "V{ý}povědní lhůta trvá tři měsíce." },
+    { text: "Ve v{i}tríně cukrárny stály dorty ozdobené čokoládou a ovocem." },
+    { text: "V{i}zitku s telefonním číslem mu předal na konci schůzky." },
+    { text: "V{i}deo o životě žiraf sledovaly děti s otevřenými ústy." },
   ],
 
   z: [
